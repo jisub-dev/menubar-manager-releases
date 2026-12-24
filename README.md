@@ -10,7 +10,7 @@ Windows 작업 표시줄의 "숨겨진 아이콘 표시"처럼 한 줄에 4개�
 ### 방법 1. 터미널 한 줄 (추천)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/jisub-dev/menubar-manager-releases/main/install.sh | bash
+curl -fsSL https://menubar-manager.vercel.app/install.sh | bash
 ```
 
 - 최신 버전을 받아 검증한 뒤 응용 프로그램 폴더에 설치하고 실행해요.
@@ -32,6 +32,14 @@ curl -fsSL https://raw.githubusercontent.com/jisub-dev/menubar-manager-releases/
 ## 업데이트
 
 앱이 하루에 한 번 새 버전을 확인해요. 우클릭 메뉴의 **업데이트 확인…**으로 바로 확인할 수도 있어요.
+
+## 후원
+
+혼자 만들고 있는 앱이에요. 쓸 만했다면 [커피 한 잔](https://buymeacoffee.com/jisub)으로 응원해 주세요.
+
+## 문의
+
+앱 우클릭 메뉴의 **문의하기…**로 보내 주세요. 사이트: https://menubar-manager.vercel.app
 
 ## 요구 사항
 
